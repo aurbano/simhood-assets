@@ -386,6 +386,7 @@ name = "Portable toilet"
 [[kind]]
 id = "street.lamp"
 class = "prop"
+drawn = true
 name = "Street lamp"
 
 [[kind]]
@@ -396,16 +397,19 @@ name = "Traffic light"
 [[kind]]
 id = "street.bench"
 class = "prop"
+drawn = true
 name = "Bench"
 
 [[kind]]
 id = "street.bollard"
 class = "prop"
+drawn = true
 name = "Bollard"
 
 [[kind]]
 id = "street.litter_bin"
 class = "prop"
+drawn = true
 name = "Litter bin"
 
 [[kind]]
@@ -436,11 +440,13 @@ name = "Cycle rack"
 [[kind]]
 id = "street.planter"
 class = "prop"
+drawn = true
 name = "Planter"
 
 [[kind]]
 id = "street.bus_stop"
 class = "large"
+drawn = true
 name = "Bus stop"
 
 [[kind]]
