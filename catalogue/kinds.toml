@@ -625,3 +625,33 @@ name = "Bridge"
 id = "terrain"
 class = "large"
 name = "Terrain"
+
+[[kind]]
+id = "watercraft.commercial.fishing"
+class = "vehicle"
+drawn = true
+name = "Commercial fishing boat"
+
+[[kind]]
+id = "watercraft.jet.ski"
+class = "vehicle"
+drawn = true
+name = "Jet ski with seated rider"
+
+[[kind]]
+id = "watercraft.paddleboard"
+class = "vehicle"
+drawn = true
+name = "Paddleboard with rider and paddle"
+
+[[kind]]
+id = "watercraft.runabout"
+class = "vehicle"
+drawn = true
+name = "Recreational runabout"
+
+[[kind]]
+id = "watercraft.personal.fishing"
+class = "vehicle"
+drawn = true
+name = "Personal fishing boat"

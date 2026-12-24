@@ -1,0 +1,9 @@
+id = "simhood-watercraft:runabout"
+slot = "vehicles.watercraft-runabout"
+kind = "watercraft.runabout"
+title = "Recreational runabout (temporary)"
+scale = 1.0
+forward = "+x"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"

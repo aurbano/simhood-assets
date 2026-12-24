@@ -1,0 +1,9 @@
+id = "simhood-watercraft:jet-ski"
+slot = "vehicles.watercraft-jet-ski"
+kind = "watercraft.jet.ski"
+title = "Jet ski with seated rider (temporary)"
+scale = 1.0
+forward = "+x"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"

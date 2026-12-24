@@ -220,3 +220,54 @@ style = "Simple city bicycle: frame, two wheels, bars and saddle in flat colours
 priority = "low"
 status = "have"
 notes = "Quaternius square-frame bicycle. No rider or pedalling animation; see the cyclist slot."
+
+[[slot]]
+id = "vehicles.watercraft-commercial-fishing"
+kind = "watercraft.commercial.fishing"
+name = "Commercial fishing boat"
+size = { length = 12, width = 4, height = 5.2 }
+style = "Chunky flat shaded miniature with muted solid colours."
+priority = "low"
+status = "stand-in"
+notes = "Original AI-assisted CC0 stand-in. Bow faces +X. Base at local Y=0, centred on X/Z. Place local Y=0 approximately 0.6 m below the water surface. Static geometry."
+
+[[slot]]
+id = "vehicles.watercraft-jet-ski"
+kind = "watercraft.jet.ski"
+name = "Jet ski with seated rider"
+size = { length = 3.1, width = 1.18, height = 1.43 }
+style = "Chunky flat shaded miniature with muted solid colours."
+priority = "low"
+status = "stand-in"
+notes = "Original AI-assisted CC0 stand-in. Bow faces +X. Base at local Y=0, centred on X/Z. Place local Y=0 approximately 0.12 m below the water surface. Static geometry."
+
+[[slot]]
+id = "vehicles.watercraft-paddleboard"
+kind = "watercraft.paddleboard"
+name = "Paddleboard with rider and paddle"
+size = { length = 3.4, width = 1.1, height = 1.83 }
+style = "Chunky flat shaded miniature with muted solid colours."
+priority = "low"
+status = "stand-in"
+notes = "Original AI-assisted CC0 stand-in. Bow faces +X. Base at local Y=0, centred on X/Z. Place local Y=0 approximately 0.07 m below the water surface. Static geometry."
+
+[[slot]]
+id = "vehicles.watercraft-runabout"
+kind = "watercraft.runabout"
+name = "Recreational runabout"
+size = { length = 5.8, width = 2.25, height = 1.52 }
+style = "Chunky flat shaded miniature with muted solid colours."
+priority = "low"
+status = "stand-in"
+notes = "Original AI-assisted CC0 stand-in. Bow faces +X. Base at local Y=0, centred on X/Z. Place local Y=0 approximately 0.3 m below the water surface. Static geometry."
+
+[[slot]]
+id = "vehicles.watercraft-personal-fishing"
+kind = "watercraft.personal.fishing"
+name = "Personal fishing boat"
+size = { length = 4.8, width = 1.85, height = 1.7 }
+style = "Chunky flat shaded miniature with muted solid colours."
+priority = "low"
+status = "stand-in"
+notes = "Original AI-assisted CC0 stand-in. Bow faces +X. Base at local Y=0, centred on X/Z. Place local Y=0 approximately 0.25 m below the water surface. Static geometry."
+
