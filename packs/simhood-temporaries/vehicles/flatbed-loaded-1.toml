@@ -1,0 +1,11 @@
+id = "simhood-temporaries:flatbed-loaded-1"
+slot = "vehicles.flatbed-loaded"
+kind = "truck.flatbed"
+title = "Flatbed with building materials (temporary)"
+scale = 1.0
+forward = "+x"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"
+tint_key = "#d9d9d9"
+tint_tolerance = 0.075

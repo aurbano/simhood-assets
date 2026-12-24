@@ -31,7 +31,7 @@ name = "Panel van"
 size = { length = 5.5, width = 2.0, height = 2.5 }
 style = "Plain-bodied panel van the size of a Ford Transit, no livery, sliding side door; body tintable."
 priority = "high"
-status = "missing"
+status = "stand-in"
 tint = "body paint"
 plan = "commission"
 notes = "Research: commission in the KayKit vehicle language; do not squeeze or enlarge Kenney's toy van. Size: Ford Transit long-wheelbase reference."
@@ -43,7 +43,7 @@ name = "7.5 tonne rigid lorry"
 size = { length = 7.5, width = 2.4, height = 3.4 }
 style = "UK cab-over cab and chassis with a correctly proportioned box body, the base for the other specialist lorries; body tintable."
 priority = "high"
-status = "missing"
+status = "stand-in"
 tint = "body paint"
 plan = "commission"
 notes = "Research: reuse one cab and chassis across the rigid, mixer, crane and bin lorries so they look like one fleet. Size: 7.5 t box lorry reference."
@@ -55,7 +55,7 @@ name = "Articulated lorry"
 size = { length = 16.5, width = 2.55, height = 4.0 }
 style = "Cab plus 13.6 m box trailer, UK tractor unit; one model with the trailer attached."
 priority = "high"
-status = "missing"
+status = "stand-in"
 tint = "body paint"
 plan = "kitbash"
 notes = "Research: reduce Rgsdev's 3,300-triangle cab-and-trailer combination to under 3,000 triangles for a 10 m urban artic; a full 16.5 m version needs a longer trailer. Size: UK 44 t artic reference."
@@ -77,7 +77,7 @@ name = "Flatbed with building materials"
 size = { length = 6.0, width = 2.4, height = 3.0 }
 style = "A flatbed carrying timber and brick packs, as one model under the vehicle budget."
 priority = "low"
-status = "missing"
+status = "stand-in"
 plan = "kitbash"
 notes = "Research: add a low-triangle timber and brick load to the selected Kenney flatbed; the whole vehicle must stay under 3,000 triangles."
 
@@ -98,7 +98,7 @@ name = "Concrete mixer lorry"
 size = { length = 8.5, width = 2.5, height = 3.8 }
 style = "Drum mixer on a rigid chassis with a rear chute; drum and chassis separate colours."
 priority = "medium"
-status = "missing"
+status = "stand-in"
 plan = "kitbash"
 notes = "Research: rebuild the compact 5.8 m role, or put a drum and chute on the commissioned rigid chassis. Size: 8 m, 6 m3 mixer reference."
 
@@ -109,7 +109,7 @@ name = "Crane lorry"
 size = { length = 9.5, width = 2.5, height = 3.8 }
 style = "Small lorry-mounted knuckle-boom crane with stabilisers, folded for travel. Not a tower crane."
 priority = "low"
-status = "missing"
+status = "stand-in"
 plan = "commission"
 notes = "Research: folded knuckle-boom on the common flatbed chassis. Size: 18 t lorry loader reference."
 
@@ -120,7 +120,7 @@ name = "Bin lorry"
 size = { length = 10.0, width = 2.5, height = 3.5 }
 style = "UK rear-loading refuse lorry with a hopper at the back and a tall body, for the waste depot; body tintable."
 priority = "high"
-status = "missing"
+status = "stand-in"
 tint = "body paint"
 plan = "commission"
 notes = "Research: a compact 5.5 m lorry can be made by kitbashing Kenney's refuse truck, but a proper long rear-loader is commissioned for standard service. Size: 26 t refuse collection vehicle."
@@ -152,7 +152,7 @@ name = "Combine harvester"
 size = { length = 9.0, width = 3.5, height = 4.0 }
 style = "Harvesting machine with a header at the front, cab above and grain tank behind."
 priority = "low"
-status = "missing"
+status = "stand-in"
 plan = "commission"
 notes = "Research: skip until a harvest scene needs it; the trailer covers the farm request for now. Size: mid-size combine harvester reference."
 
@@ -174,7 +174,7 @@ name = "Full-size bus"
 size = { length = 12.0, width = 2.55, height = 3.0 }
 style = "Single-deck 12 m city bus with a low floor and doors at front and centre; body tintable."
 priority = "medium"
-status = "missing"
+status = "stand-in"
 tint = "body paint"
 plan = "commission"
 notes = "Research: a proper 12 m body with suitable width and height; the Quaternius bus is too short and broad. Size: 12 m single-deck bus."
@@ -196,7 +196,7 @@ name = "Full-size coach"
 size = { length = 12.0, width = 2.55, height = 3.6 }
 style = "Long-distance 12 m coach, two axles plus tag axle, tall body with dark windows."
 priority = "medium"
-status = "missing"
+status = "stand-in"
 plan = "commission"
 notes = "Research: commission a 12 to 13 m coach rather than enlarging the compact one. Size: 12 m coach."
 
@@ -207,7 +207,7 @@ name = "Hearse"
 size = { length = 5.3, width = 1.9, height = 1.6 }
 style = "Long dark estate-style car with a glass-sided rear compartment, the same chunky proportions as the KayKit cars."
 priority = "medium"
-status = "missing"
+status = "stand-in"
 plan = "kitbash"
 notes = "Research: remodel the KayKit estate's rear body and glazing, keeping its wheels. Size: UK hearse (Mercedes E-class conversion)."
 
@@ -220,3 +220,53 @@ style = "Simple city bicycle: frame, two wheels, bars and saddle in flat colours
 priority = "low"
 status = "have"
 notes = "Quaternius square-frame bicycle. No rider or pedalling animation; see the cyclist slot."
+
+[[slot]]
+id = "vehicles.watercraft-commercial-fishing"
+kind = "watercraft.commercial.fishing"
+name = "Commercial fishing boat"
+size = { length = 12, width = 4, height = 5.2 }
+style = "Chunky flat shaded miniature with muted solid colours."
+priority = "low"
+status = "stand-in"
+notes = "Original AI-assisted CC0 stand-in. Bow faces +X. Base at local Y=0, centred on X/Z. Place local Y=0 approximately 0.6 m below the water surface. Static geometry."
+
+[[slot]]
+id = "vehicles.watercraft-jet-ski"
+kind = "watercraft.jet.ski"
+name = "Jet ski with seated rider"
+size = { length = 3.1, width = 1.18, height = 1.43 }
+style = "Chunky flat shaded miniature with muted solid colours."
+priority = "low"
+status = "stand-in"
+notes = "Original AI-assisted CC0 stand-in. Bow faces +X. Base at local Y=0, centred on X/Z. Place local Y=0 approximately 0.12 m below the water surface. Static geometry."
+
+[[slot]]
+id = "vehicles.watercraft-paddleboard"
+kind = "watercraft.paddleboard"
+name = "Paddleboard with rider and paddle"
+size = { length = 3.4, width = 1.1, height = 1.83 }
+style = "Chunky flat shaded miniature with muted solid colours."
+priority = "low"
+status = "stand-in"
+notes = "Original AI-assisted CC0 stand-in. Bow faces +X. Base at local Y=0, centred on X/Z. Place local Y=0 approximately 0.07 m below the water surface. Static geometry."
+
+[[slot]]
+id = "vehicles.watercraft-runabout"
+kind = "watercraft.runabout"
+name = "Recreational runabout"
+size = { length = 5.8, width = 2.25, height = 1.52 }
+style = "Chunky flat shaded miniature with muted solid colours."
+priority = "low"
+status = "stand-in"
+notes = "Original AI-assisted CC0 stand-in. Bow faces +X. Base at local Y=0, centred on X/Z. Place local Y=0 approximately 0.3 m below the water surface. Static geometry."
+
+[[slot]]
+id = "vehicles.watercraft-personal-fishing"
+kind = "watercraft.personal.fishing"
+name = "Personal fishing boat"
+size = { length = 4.8, width = 1.85, height = 1.7 }
+style = "Chunky flat shaded miniature with muted solid colours."
+priority = "low"
+status = "stand-in"
+notes = "Original AI-assisted CC0 stand-in. Bow faces +X. Base at local Y=0, centred on X/Z. Place local Y=0 approximately 0.25 m below the water surface. Static geometry."

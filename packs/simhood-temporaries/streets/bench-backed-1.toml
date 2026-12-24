@@ -1,0 +1,9 @@
+id = "simhood-temporaries:bench-backed-1"
+slot = "streets.bench-backed"
+kind = "street.bench"
+title = "Backed public bench (temporary)"
+scale = 1.0
+forward = "+z"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"

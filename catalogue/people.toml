@@ -30,7 +30,7 @@ name = "Cyclist with rider"
 size = { length = 1.8, width = 0.6, height = 1.75 }
 style = "Normal-proportioned rider on a bicycle in a cycling pose, hands on the bars and feet on the pedals; clothing tintable."
 priority = "medium"
-status = "missing"
+status = "stand-in"
 plan = "commission"
 notes = "Research: no rider-on-bicycle asset found; the complete assembly counts against the vehicle budget."
 
@@ -41,6 +41,6 @@ name = "Pedestrian with walk cycle"
 size = { length = 0.65, width = 0.5, height = 1.75 }
 style = "A pedestrian that can walk: a rigged figure with a walk animation, in the style of the static pedestrians."
 priority = "low"
-status = "missing"
+status = "stand-in"
 plan = "commission"
 notes = "Research: only needed if the client wants articulated walking rather than translated static poses."

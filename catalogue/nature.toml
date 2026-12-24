@@ -34,7 +34,7 @@ name = "Ash tree"
 size = { length = 5.0, width = 5.0, height = 12.0 }
 style = "Lighter, branching crown for field trees, still in solid canopy groups."
 priority = "low"
-status = "missing"
+status = "stand-in"
 tint = "leaves"
 plan = "kitbash"
 notes = "Research: reshape the Kenney thin tree into an identifiable ash, and review it as a new model before labelling it ash."
@@ -46,7 +46,7 @@ name = "Hawthorn"
 size = { length = 3.0, width = 3.0, height = 4.5 }
 style = "Small irregular, often multi-stemmed hedgerow tree with a dense low crown; optional blossom or berries."
 priority = "low"
-status = "missing"
+status = "stand-in"
 tint = "leaves"
 plan = "commission"
 notes = "Research: use tree.hawthorn, not a relabelled clipped hedge. Size: hedgerow hawthorn."
@@ -58,7 +58,7 @@ name = "Poplar"
 size = { length = 3.0, width = 3.0, height = 15.0 }
 style = "Tall narrow poplar with a solid column crown."
 priority = "low"
-status = "missing"
+status = "stand-in"
 variants = 2
 tint = "leaves"
 plan = "any"
@@ -71,7 +71,7 @@ name = "Palm tree"
 size = { length = 4.0, width = 4.0, height = 10.0 }
 style = "Single-trunk palm with a simple crown of fronds, for warm and coastal terrain."
 priority = "low"
-status = "missing"
+status = "stand-in"
 variants = 2
 tint = "leaves"
 plan = "any"
@@ -84,7 +84,7 @@ name = "Cactus"
 size = { length = 1.2, width = 1.2, height = 3.0 }
 style = "Simple saguaro-style cactus for desert terrain."
 priority = "low"
-status = "missing"
+status = "stand-in"
 variants = 2
 plan = "any"
 notes = "A kind the client already draws; no sourced model yet."
@@ -147,7 +147,7 @@ name = "Ferns"
 size = { length = 0.8, width = 0.8, height = 0.6 }
 style = "Low fern clump in solid greens."
 priority = "low"
-status = "missing"
+status = "stand-in"
 variants = 3
 tint = "leaves"
 plan = "any"
@@ -160,7 +160,7 @@ name = "Scrub"
 size = { length = 1.0, width = 1.0, height = 0.7 }
 style = "Dry, low scrub bush for arid ground."
 priority = "low"
-status = "missing"
+status = "stand-in"
 variants = 3
 plan = "any"
 notes = "A kind the client already draws; no sourced model yet."
@@ -172,7 +172,7 @@ name = "Flowers"
 size = { length = 0.5, width = 0.5, height = 0.4 }
 style = "Small flowering patch in clean flat colours."
 priority = "low"
-status = "missing"
+status = "stand-in"
 variants = 3
 plan = "any"
 notes = "A kind the client already draws; no sourced model yet."

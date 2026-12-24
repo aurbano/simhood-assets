@@ -1,0 +1,9 @@
+id = "simhood-temporaries:window-strip-1"
+slot = "building-parts.window-strip"
+kind = "part.window.strip"
+title = "Factory strip window (temporary)"
+scale = 1.0
+forward = "+z"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"

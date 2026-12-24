@@ -1,0 +1,9 @@
+id = "simhood-temporaries:phone-box-k6-1"
+slot = "streets.phone-box-k6"
+kind = "street.phone_box"
+title = "Red K6 phone box (temporary)"
+scale = 1.0
+forward = "+z"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"

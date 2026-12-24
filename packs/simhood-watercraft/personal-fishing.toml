@@ -1,0 +1,9 @@
+id = "simhood-watercraft:personal-fishing"
+slot = "vehicles.watercraft-personal-fishing"
+kind = "watercraft.personal.fishing"
+title = "Personal fishing boat (temporary)"
+scale = 1.0
+forward = "+x"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"

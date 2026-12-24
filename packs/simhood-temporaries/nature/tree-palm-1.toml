@@ -1,0 +1,9 @@
+id = "simhood-temporaries:tree-palm-1"
+slot = "nature.tree-palm"
+kind = "tree.palm"
+title = "Palm tree (variant 1) (temporary)"
+scale = 1.0
+forward = "+x"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"

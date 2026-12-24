@@ -1,0 +1,9 @@
+id = "simhood-temporaries:combine-1"
+slot = "vehicles.combine"
+kind = "combine"
+title = "Combine harvester (temporary)"
+scale = 1.0
+forward = "+x"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"
