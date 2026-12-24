@@ -21,121 +21,145 @@ name = "Lorry (generic)"
 [[kind]]
 id = "van"
 class = "vehicle"
+drawn = true
 name = "Van"
 
 [[kind]]
 id = "truck.rigid"
 class = "vehicle"
+drawn = true
 name = "Rigid lorry"
 
 [[kind]]
 id = "truck.artic"
 class = "vehicle"
+drawn = true
 name = "Articulated lorry"
 
 [[kind]]
 id = "truck.flatbed"
 class = "vehicle"
+drawn = true
 name = "Flatbed lorry"
 
 [[kind]]
 id = "truck.tipper"
 class = "vehicle"
+drawn = true
 name = "Tipper lorry"
 
 [[kind]]
 id = "truck.mixer"
 class = "vehicle"
+drawn = true
 name = "Concrete mixer lorry"
 
 [[kind]]
 id = "truck.crane"
 class = "vehicle"
+drawn = true
 name = "Crane lorry"
 
 [[kind]]
 id = "truck.bin"
 class = "vehicle"
+drawn = true
 name = "Bin lorry"
 
 [[kind]]
 id = "tractor"
 class = "vehicle"
+drawn = true
 name = "Tractor"
 
 [[kind]]
 id = "tractor.trailer"
 class = "vehicle"
+drawn = true
 name = "Farm trailer"
 
 [[kind]]
 id = "combine"
 class = "vehicle"
+drawn = true
 name = "Combine harvester"
 
 [[kind]]
 id = "bus"
 class = "vehicle"
+drawn = true
 name = "Bus"
 
 [[kind]]
 id = "coach"
 class = "vehicle"
+drawn = true
 name = "Coach"
 
 [[kind]]
 id = "hearse"
 class = "vehicle"
+drawn = true
 name = "Hearse"
 
 [[kind]]
 id = "bicycle"
 class = "vehicle"
+drawn = true
 name = "Bicycle"
 
 [[kind]]
 id = "part.window.sash"
 class = "prop"
+drawn = true
 name = "Sash window"
 
 [[kind]]
 id = "part.window.casement"
 class = "prop"
+drawn = true
 name = "Casement window"
 
 [[kind]]
 id = "part.window.shopfront"
 class = "prop"
+drawn = true
 name = "Shopfront glazing"
 
 [[kind]]
 id = "part.window.curtain_wall"
 class = "prop"
+drawn = true
 name = "Curtain-wall panel"
 
 [[kind]]
 id = "part.window.strip"
 class = "prop"
+drawn = true
 name = "Strip window"
 
 [[kind]]
 id = "part.door.front"
 class = "prop"
+drawn = true
 name = "Front door"
 
 [[kind]]
 id = "part.door.shop"
 class = "prop"
+drawn = true
 name = "Shop door"
 
 [[kind]]
 id = "part.door.shutter"
 class = "prop"
+drawn = true
 name = "Roller shutter"
 
 [[kind]]
 id = "part.door.loading"
 class = "prop"
+drawn = true
 name = "Loading-bay door"
 
 [[kind]]
@@ -146,16 +170,19 @@ name = "Barn door"
 [[kind]]
 id = "part.door.step"
 class = "prop"
+drawn = true
 name = "Doorstep"
 
 [[kind]]
 id = "part.roof.chimney"
 class = "prop"
+drawn = true
 name = "Chimney stack"
 
 [[kind]]
 id = "part.roof.dormer"
 class = "prop"
+drawn = true
 name = "Dormer"
 
 [[kind]]
@@ -166,26 +193,31 @@ name = "Roof vent"
 [[kind]]
 id = "part.roof.hvac"
 class = "prop"
+drawn = true
 name = "Rooftop air-conditioning unit"
 
 [[kind]]
 id = "part.roof.dish"
 class = "prop"
+drawn = true
 name = "Satellite dish"
 
 [[kind]]
 id = "part.roof.solar"
 class = "prop"
+drawn = true
 name = "Solar panel"
 
 [[kind]]
 id = "part.wall.drainpipe"
 class = "prop"
+drawn = true
 name = "Drainpipe"
 
 [[kind]]
 id = "part.wall.ac"
 class = "prop"
+drawn = true
 name = "Wall air-conditioning unit"
 
 [[kind]]
@@ -196,11 +228,13 @@ name = "Sign bracket"
 [[kind]]
 id = "part.wall.awning"
 class = "prop"
+drawn = true
 name = "Awning"
 
 [[kind]]
 id = "part.wall.balcony"
 class = "prop"
+drawn = true
 name = "Balcony"
 
 [[kind]]
@@ -211,16 +245,19 @@ name = "Sawtooth roof"
 [[kind]]
 id = "industry.chimney"
 class = "large"
+drawn = true
 name = "Factory chimney"
 
 [[kind]]
 id = "industry.silo"
 class = "large"
+drawn = true
 name = "Silo or hopper"
 
 [[kind]]
 id = "industry.pipes"
 class = "prop"
+drawn = true
 name = "Pipework"
 
 [[kind]]
@@ -231,31 +268,37 @@ name = "Loading dock"
 [[kind]]
 id = "yard.pallet"
 class = "prop"
+drawn = true
 name = "Pallet"
 
 [[kind]]
 id = "yard.crate"
 class = "prop"
+drawn = true
 name = "Crate"
 
 [[kind]]
 id = "yard.container"
 class = "prop"
+drawn = true
 name = "Shipping container"
 
 [[kind]]
 id = "yard.drum"
 class = "prop"
+drawn = true
 name = "Oil drum"
 
 [[kind]]
 id = "yard.skip"
 class = "prop"
+drawn = true
 name = "Skip"
 
 [[kind]]
 id = "yard.wheelie_bin"
 class = "prop"
+drawn = true
 name = "Wheelie bin"
 
 [[kind]]
@@ -271,6 +314,7 @@ name = "Yard gate"
 [[kind]]
 id = "yard.forklift"
 class = "vehicle"
+drawn = true
 name = "Forklift"
 
 [[kind]]
@@ -296,31 +340,37 @@ name = "Round bale"
 [[kind]]
 id = "farm.bale_square"
 class = "prop"
+drawn = true
 name = "Square bale"
 
 [[kind]]
 id = "farm.trough"
 class = "prop"
+drawn = true
 name = "Water trough"
 
 [[kind]]
 id = "farm.crop_wheat"
 class = "prop"
+drawn = true
 name = "Wheat crop"
 
 [[kind]]
 id = "farm.crop_veg"
 class = "prop"
+drawn = true
 name = "Vegetable crop"
 
 [[kind]]
 id = "farm.hedge"
 class = "prop"
+drawn = true
 name = "Hedge"
 
 [[kind]]
 id = "farm.gate"
 class = "prop"
+drawn = true
 name = "Field gate"
 
 [[kind]]
@@ -331,36 +381,43 @@ name = "Dry-stone wall"
 [[kind]]
 id = "animal.sheep"
 class = "prop"
+drawn = true
 name = "Sheep"
 
 [[kind]]
 id = "animal.cow"
 class = "prop"
+drawn = true
 name = "Cow"
 
 [[kind]]
 id = "site.scaffold"
 class = "large"
+drawn = true
 name = "Scaffolding"
 
 [[kind]]
 id = "site.crane"
 class = "large"
+drawn = true
 name = "Tower crane"
 
 [[kind]]
 id = "site.cabin"
 class = "large"
+drawn = true
 name = "Site cabin"
 
 [[kind]]
 id = "site.fence"
 class = "prop"
+drawn = true
 name = "Site fence"
 
 [[kind]]
 id = "site.mixer"
 class = "prop"
+drawn = true
 name = "Cement mixer"
 
 [[kind]]
@@ -376,11 +433,13 @@ name = "Sand pile"
 [[kind]]
 id = "site.timber"
 class = "prop"
+drawn = true
 name = "Timber stack"
 
 [[kind]]
 id = "site.portaloo"
 class = "prop"
+drawn = true
 name = "Portable toilet"
 
 [[kind]]
@@ -392,6 +451,7 @@ name = "Street lamp"
 [[kind]]
 id = "street.traffic_light"
 class = "prop"
+drawn = true
 name = "Traffic light"
 
 [[kind]]
@@ -420,11 +480,13 @@ name = "Post box"
 [[kind]]
 id = "street.phone_box"
 class = "prop"
+drawn = true
 name = "Phone box"
 
 [[kind]]
 id = "street.sign"
 class = "prop"
+drawn = true
 name = "Road sign"
 
 [[kind]]
@@ -435,6 +497,7 @@ name = "Belisha beacon"
 [[kind]]
 id = "street.cycle_rack"
 class = "prop"
+drawn = true
 name = "Cycle rack"
 
 [[kind]]
@@ -452,11 +515,13 @@ name = "Bus stop"
 [[kind]]
 id = "person.pedestrian"
 class = "prop"
+drawn = true
 name = "Pedestrian"
 
 [[kind]]
 id = "person.cyclist"
 class = "prop"
+drawn = true
 name = "Cyclist"
 
 [[kind]]
@@ -492,6 +557,7 @@ name = "Cactus"
 [[kind]]
 id = "tree.hawthorn"
 class = "prop"
+drawn = true
 name = "Hawthorn"
 
 [[kind]]
