@@ -1,0 +1,9 @@
+id = "simhood-temporaries:window-curtain-wall-1"
+slot = "building-parts.window-curtain-wall"
+kind = "part.window.curtain_wall"
+title = "Curtain-wall panel (temporary)"
+scale = 1.0
+forward = "+z"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"

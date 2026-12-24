@@ -78,7 +78,7 @@ name = "Backed public bench"
 size = { length = 1.8, width = 0.7, height = 0.9 }
 style = "Public bench with a restrained timber back, in the same style as the backless bench."
 priority = "low"
-status = "missing"
+status = "stand-in"
 plan = "kitbash"
 notes = "Research: add a back to the KayKit bench, keeping the 0.45 m seat height."
 
@@ -130,7 +130,7 @@ name = "Red K6 phone box"
 size = { length = 1.0, width = 1.0, height = 2.5 }
 style = "Red K6 kiosk with a domed roof, glazing bars and a telephone panel."
 priority = "medium"
-status = "missing"
+status = "stand-in"
 plan = "commission"
 notes = "Research: one clean low-poly K6 with a recognisable roof and glazing bars. Size: Gilbert Scott K6 kiosk."
 

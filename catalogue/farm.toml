@@ -138,7 +138,7 @@ name = "Continuous rural hedge"
 size = { length = 6.0, width = 1.2, height = 1.5 }
 style = "Long hedgerow run that joins hedge sections with some undergrowth, under 1,500 triangles."
 priority = "low"
-status = "missing"
+status = "stand-in"
 tint = "leaves"
 plan = "kitbash"
 notes = "Research: join four Bush2 canopies with restrained undergrowth."

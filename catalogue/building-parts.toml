@@ -8,7 +8,7 @@ name = "Sash window"
 size = { length = 0.9, width = 0.15, height = 1.4 }
 style = "Two-over-two sliding sash window with white frame and a deep sill, tall and narrow, for terraces and semis."
 priority = "high"
-status = "missing"
+status = "stand-in"
 plan = "commission"
 notes = "Research: no sash window matched; the casement windows stand in for now. Size: typical Victorian sash opening."
 
@@ -30,7 +30,7 @@ name = "Shopfront window"
 size = { length = 3.0, width = 0.2, height = 3.0 }
 style = "Large ground-floor shop window with a thin frame and a low stall riser, one per 3 m frontage."
 priority = "high"
-status = "missing"
+status = "stand-in"
 plan = "procedural"
 notes = "Research: Kenney's large-window pieces include a building volume and are not detached parts; draw it in the game's building generator or commission a flat-backed piece. Size: one 3 m shop frontage."
 
@@ -41,7 +41,7 @@ name = "Curtain-wall panel"
 size = { length = 1.5, width = 0.25, height = 3.0 }
 style = "Office glazing panel, floor to ceiling, thin dark mullions and a spandrel strip."
 priority = "medium"
-status = "missing"
+status = "stand-in"
 plan = "commission"
 notes = "No standalone curtain-wall panel found in any sourced pack. Size: one 1.5 m module, one 3 m storey."
 
@@ -52,7 +52,7 @@ name = "Factory strip window"
 size = { length = 4.0, width = 0.2, height = 1.4 }
 style = "Long horizontal band of glazing with thin frames, for factory and warehouse walls."
 priority = "medium"
-status = "missing"
+status = "stand-in"
 plan = "procedural"
 notes = "Research: Factory Kit's structure windows carry deep roof geometry; generate bands of about 1.4 m in the building generator."
 
@@ -136,7 +136,7 @@ name = "Dormer window"
 size = { length = 2.0, width = 2.0, height = 1.8 }
 style = "Small gabled dormer with a window and cheeks, fitted into a pitched roof."
 priority = "low"
-status = "missing"
+status = "stand-in"
 plan = "kitbash"
 notes = "Research: combine a casement window with procedural cheeks and a small gabled roof, fitted to the host roof's pitch."
 

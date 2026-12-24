@@ -1,0 +1,9 @@
+id = "simhood-temporaries:tree-hawthorn-1"
+slot = "nature.tree-hawthorn"
+kind = "tree.hawthorn"
+title = "Hawthorn (temporary)"
+scale = 1.0
+forward = "+x"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"

@@ -1,0 +1,9 @@
+id = "simhood-temporaries:roof-dormer-1"
+slot = "building-parts.roof-dormer"
+kind = "part.roof.dormer"
+title = "Dormer window (temporary)"
+scale = 1.0
+forward = "+z"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"

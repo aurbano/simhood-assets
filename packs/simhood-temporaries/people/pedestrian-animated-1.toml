@@ -1,0 +1,11 @@
+id = "simhood-temporaries:pedestrian-animated-1"
+slot = "people.pedestrian-animated"
+kind = "person.pedestrian"
+title = "Pedestrian with walk cycle (temporary)"
+scale = 1.0
+forward = "+x"
+ai_tool = "OpenAI Codex"
+ai_model = "GPT-6"
+ai_plan = "paid"
+tint_key = "#d9d9d9"
+tint_tolerance = 0.075
