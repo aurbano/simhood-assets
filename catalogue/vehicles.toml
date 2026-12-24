@@ -270,4 +270,3 @@ style = "Chunky flat shaded miniature with muted solid colours."
 priority = "low"
 status = "stand-in"
 notes = "Original AI-assisted CC0 stand-in. Bow faces +X. Base at local Y=0, centred on X/Z. Place local Y=0 approximately 0.25 m below the water surface. Static geometry."
-
